@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#22333B"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DAFTAR"
+            android:textSize="28sp"
+            android:textColor="#FFFFFF"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Buat akun baru untuk memulai"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Form Input -->
+        <EditText
+            android:id="@+id/editTextFullName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Nama Lengkap"
+            android:inputType="textPersonName"
+            android:padding="16dp"
+            android:background="@drawable/rounded_white_bg"
+            android:textColor="#22333B"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editTextUsername"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Username"
+            android:inputType="text"
+            android:padding="16dp"
+            android:background="@drawable/rounded_white_bg"
+            android:textColor="#22333B"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editTextPassword"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="16dp"
+            android:background="@drawable/rounded_white_bg"
+            android:textColor="#22333B"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editTextMajor"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Jurusan"
+            android:inputType="text"
+            android:padding="16dp"
+            android:background="@drawable/rounded_white_bg"
+            android:textColor="#22333B"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editTextSemester"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Semester (1-8)"
+            android:inputType="number"
+            android:padding="16dp"
+            android:background="@drawable/rounded_white_bg"
+            android:textColor="#22333B"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/buttonSignUp"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="DAFTAR"
+            android:textSize="18sp"
+            android:background="@drawable/rounded_button_bg"
+            android:textColor="#22333B"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/textViewBackToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sudah punya akun? Login"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+</ScrollView>

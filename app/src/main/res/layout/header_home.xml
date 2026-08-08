@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    android:gravity="center_vertical">
+
+    <!-- Logo & Tagline -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CONFLUX"
+            android:textSize="24sp"
+            android:textColor="#22333B"
+            android:fontFamily="sans-serif-medium" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Path, Your Pace, Your Flow"
+            android:textSize="12sp"
+            android:textColor="#555"
+            android:fontFamily="sans-serif-light" />
+
+        <TextView
+            android:id="@+id/textViewGreeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selamat pagi!"
+            android:textSize="16sp"
+            android:textColor="#22333B"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+    <!-- Foto Profil -->
+    <ImageView
+        android:id="@+id/imageViewProfile"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/ic_user_placeholder"
+        android:scaleType="centerCrop" />
+
+</LinearLayout>

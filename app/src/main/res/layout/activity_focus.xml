@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#22333B">
+
+    <!-- Konten Utama (diberi weight agar mengisi ruang di atas bottom nav) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Focus time"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Search Bar (Opsional) -->
+        <EditText
+            android:id="@+id/editTextSearch"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Cari materi..."
+            android:inputType="text"
+            android:drawableStart="@drawable/ic_search"
+            android:drawablePadding="12dp"
+            android:paddingStart="16dp"
+            android:background="@drawable/rounded_grey_bg"
+            android:layout_marginBottom="24dp"
+            android:visibility="gone"/> <!-- Sementara disembunyikan -->
+
+        <!-- Timer Display -->
+        <TextView
+            android:id="@+id/textViewTimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="25:00"
+            android:textSize="64sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginVertical="32dp" />
+
+        <!-- Control Buttons -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center">
+
+            <Button
+                android:id="@+id/buttonStartPause"
+                android:layout_width="100dp"
+                android:layout_height="56dp"
+                android:text="▶"
+                android:textSize="24sp"
+                android:background="@drawable/rounded_button_purple"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/buttonReset"
+                android:layout_width="100dp"
+                android:layout_height="56dp"
+                android:text="↺"
+                android:textSize="24sp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/rounded_button_purple"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/textViewStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="Siap fokus?"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- BOTTOM NAVIGATION: TETAP DI BAWAH -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:itemIconTint="#22333B"
+        app:itemTextColor="#22333B"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>
