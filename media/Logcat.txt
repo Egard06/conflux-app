@@ -1,0 +1,155 @@
+2025-12-01 23:45:05.238 19917-19917 TranClassInfo           com.example.conflux                  D  using com.transsion.hubcore.multidisplay.ITranMultiDisplayCoreComponent$1@7b63c3e instead of [com.transsion.display.multidisplay.core.MultiDisplayCoreComponentImpl] from com.transsion.hubcore.multidisplay.ITranMultiDisplayCoreComponent
+2025-12-01 23:45:05.239 19917-23815 Compatibil...geReporter com.example.conflux                  D  Compat change id reported: 160794467; UID 10493; state: ENABLED
+2025-12-01 23:45:05.253 19917-23815 Compatibil...geReporter com.example.conflux                  D  Compat change id reported: 194532703; UID 10493; state: ENABLED
+2025-12-01 23:45:05.253 19917-23815 Compatibil...geReporter com.example.conflux                  D  Compat change id reported: 253665015; UID 10493; state: ENABLED
+2025-12-01 23:45:05.259 19917-19917 chaoyu                  com.example.conflux                  D  spd scroll_adjust of max_fing_velocity 2: 24000
+2025-12-01 23:45:05.259 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.view.TranViewImpl@29a49aa from com.transsion.hubcore.view.ITranView
+2025-12-01 23:45:05.260 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.appturbo.implement.TranViewAppturboImpl@19f599b from com.transsion.hubcore.appturbo.ITranViewAppturboComponent
+2025-12-01 23:45:05.260 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.appturbo.TranAppturboServiceImpl@7089138 from com.transsion.hubcore.spdopts.appturbo.ITranAppturboService
+2025-12-01 23:45:05.262 19917-19917 os.SingleLice           com.example.conflux                  D  instance successfully. com.transsion.dragdrop.v1.DragDropLice@4351511 from com.transsion.dragdrop.DragDropLiceFactory
+2025-12-01 23:45:05.262 19917-19917 os.SingleLiceFactory    com.example.conflux                  D  instance successfully. com.transsion.dragdrop.v1.DragDropLice@4351511 from android.view.IViewLice
+2025-12-01 23:45:05.262 19917-19917 os.LiceInfo             com.example.conflux                  D  instance successfully. com.transsion.view.ViewLice@32b5676 from android.view.IViewLice
+2025-12-01 23:45:05.264 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.magellan.implement.TranMagellanViewComponentImpl@55188e4 from com.transsion.hubcore.magellan.ITranMagellanViewComponent
+2025-12-01 23:45:05.267 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.internal.TranInternalViewImpl@1104f50 from com.transsion.hubcore.internal.ITranInternalView
+2025-12-01 23:45:05.267 19917-19917 os.SingleLice           com.example.conflux                  D  instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@3fc5549 from com.transsion.whitenavigation.WhiteNavigationLiceFactory
+2025-12-01 23:45:05.267 19917-19917 os.SingleLiceFactory    com.example.conflux                  D  instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@3fc5549 from com.android.internal.IInternalViewLice
+2025-12-01 23:45:05.267 19917-19917 os.SingleLice           com.example.conflux                  D  instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@3e2be4e from com.transsion.screenshothelper.ScreenShotHelperImplLiceFactory
+2025-12-01 23:45:05.267 19917-19917 os.SingleLiceFactory    com.example.conflux                  D  instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@3e2be4e from com.android.internal.IInternalViewLice
+2025-12-01 23:45:05.267 19917-19917 os.SingleLiceFactory    com.example.conflux                  D  using com.android.internal.IInternalViewLice$DefaultImpl@bdafb6f instead of com.transsion.flamboyant.FlamboyantLiceFactory  from com.android.internal.IInternalViewLice
+2025-12-01 23:45:05.267 19917-19917 os.LiceInfo             com.example.conflux                  D  instance successfully. com.transsion.internal.InternalViewLice@bb3107c from com.android.internal.IInternalViewLice
+2025-12-01 23:45:05.278 19917-19917 example.conflux         com.example.conflux                  I  hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+2025-12-01 23:45:05.284 19917-19917 Compatibil...geReporter com.example.conflux                  D  Compat change id reported: 210923482; UID 10493; state: ENABLED
+2025-12-01 23:45:05.327   978-1039  BufferQueueDebug        surfaceflinger                       E  [ActivityRecord{29b6f40 u0 com.example.conflux/.view.home.HomeActivity t2210}#160209](this:0xb4000079dc14e090,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'ActivityRecord{29b6f40 u0 com.example.conflux/.view.home.HomeActivity t2210}#160209'
+2025-12-01 23:45:05.336   978-1039  BufferQueueDebug        surfaceflinger                       E  [82a4ac3 ActivityRecordInputSink com.example.conflux/.view.home.HomeActivity#160210](this:0xb4000079dc0f2e90,id:-1,api:0,p:-1,c:-1) id info cannot be read from '82a4ac3 ActivityRecordInputSink com.example.conflux/.view.home.HomeActivity#160210'
+2025-12-01 23:45:05.339 19917-23806 ActivityThreadLice      com.example.conflux                  D  received OSMessage 110001
+2025-12-01 23:45:05.339 19917-23806 ActivityThreadLice      com.example.conflux                  D  send OSMessage 110001 to [-1]
+2025-12-01 23:45:05.340 19917-23806 OSServiceManager        com.example.conflux                  D  update local os service os.activity from null to android.os.BinderProxy@f7e3cb3
+2025-12-01 23:45:05.357 19917-23823 libMEOW                 com.example.conflux                  D  meow new tls: 0xb400007abe82a030
+2025-12-01 23:45:05.357 19917-23823 libMEOW                 com.example.conflux                  D  applied 1 plugins for [com.example.conflux]:
+2025-12-01 23:45:05.357 19917-23823 libMEOW                 com.example.conflux                  D    plugin 1: [libMEOW_gift.so]: 0xb400007bbe809820
+2025-12-01 23:45:05.357 19917-23823 libMEOW                 com.example.conflux                  D  rebuild call chain: 0xb400007abe88a090
+2025-12-01 23:45:05.357 19917-23823 libMEOW                 com.example.conflux                  D  meow delete tls: 0xb400007abe82a030
+2025-12-01 23:45:05.360   978-1039  BufferQueueDebug        surfaceflinger                       E  [Transition Root: ActivityRecord{29b6f40 u0 com.example.conflux/.view.home.HomeActivity t2210}#160211](this:0xb4000079dbfe1890,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'Transition Root: ActivityRecord{29b6f40 u0 com.example.conflux/.view.home.HomeActivity t2210}#160211'
+2025-12-01 23:45:05.363 19917-19917 ActivityThread          com.example.conflux                  D  ++ activityComponent:com.example.conflux/com.example.conflux.view.home.HomeActivity counts:1 ALEAK_CLEAR_SUPPORT:true
+2025-12-01 23:45:05.385 19917-19917 Compatibil...geReporter com.example.conflux                  D  Compat change id reported: 171228096; UID 10493; state: ENABLED
+2025-12-01 23:45:05.386 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.386 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.401 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.401 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.405 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.405 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.407 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.407 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.409 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.409 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:05.475 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.widget.TranOverScrollerImpl@72ac4cf from com.transsion.hubcore.widget.ITranOverScroller
+2025-12-01 23:45:05.475 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.flingmanager.implement.TranFlingManagerImpl@c470e5c from com.transsion.hubcore.flingmanager.ITranFlingManager
+2025-12-01 23:45:05.510 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.appmetrics.implement.TranActivityAppMetricsImpl@b004063 from com.transsion.hubcore.appmetrics.ITranActivityAppMetricsComponent
+2025-12-01 23:45:05.513 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.appturbo.implement.TranActivityAppturboImpl@542042 from com.transsion.hubcore.appturbo.ITranActivityAppturboComponent
+2025-12-01 23:45:05.513 19917-19917 TranActivi...pturboImpl com.example.conflux                  D  onResumeHork
+2025-12-01 23:45:05.519 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.view.TranWindowManagerGlobalImpl@6eff6a8 from com.transsion.hubcore.view.ITranWindowManagerGlobal
+2025-12-01 23:45:05.519 19917-23816 nativeloader            com.example.conflux                  D  Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+2025-12-01 23:45:05.519 19917-23816 PowerHalWrapper         com.example.conflux                  I  PowerHalWrapper.getInstance 
+2025-12-01 23:45:05.522 19917-19917 SurfaceFactory          com.example.conflux                  I  [static] sSurfaceFactory = com.transsion.rt.SurfaceFactoryImpl@eb91df2
+2025-12-01 23:45:05.524 19917-19917 Compatibil...geReporter com.example.conflux                  D  Compat change id reported: 237531167; UID 10493; state: DISABLED
+2025-12-01 23:45:05.531 19917-19917 VRI[HomeActivity]       com.example.conflux                  D  hardware acceleration = true, forceHwAccelerated = false
+2025-12-01 23:45:05.532 19917-19917 config_debug            com.example.conflux                  I  updateDecorCaptionStatus: {1.0 510mcc10mnc [in_ID] ldltr sw360dp w360dp h724dp 480dpi nrml long widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 108 - 1080, 2280) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mMultiWindowMode=normal mMultiWindowId=0 mWindowResiable=6 mInLargeScreen=-1 mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mUiOptSpec=-1 mCurDisplayId=-1} s.1 fontWeightAdjustment=0} fromMultiWindow: false
+2025-12-01 23:45:05.532 19917-19917 ViewRootImpl            com.example.conflux                  D  setView appearance:0 com.example.conflux/com.example.conflux.view.home.HomeActivity
+2025-12-01 23:45:05.534   978-1039  BufferQueueDebug        surfaceflinger                       E  [fa8b9a5 com.example.conflux/com.example.conflux.view.home.HomeActivity#160212](this:0xb4000079dc175e70,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'fa8b9a5 com.example.conflux/com.example.conflux.view.home.HomeActivity#160212'
+2025-12-01 23:45:05.538 19917-19917 os.SingleLice           com.example.conflux                  D  instance successfully. com.transsion.widget.v2.FloatingToolbarLice@f527aec from com.transsion.widget.FloatingToolbarLiceFactory
+2025-12-01 23:45:05.538 19917-19917 os.SingleLiceFactory    com.example.conflux                  D  instance successfully. com.transsion.widget.v2.FloatingToolbarLice@f527aec from com.android.internal.IInternalViewLice
+2025-12-01 23:45:05.538 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.view.TranWindowLayoutImpl@61a6eb5 from com.transsion.hubcore.view.ITranWindowLayout
+2025-12-01 23:45:05.539 19917-19917 libMEOW                 com.example.conflux                  D  meow new tls: 0xb400007abe8ea0f0
+2025-12-01 23:45:05.539 19917-19917 libMEOW                 com.example.conflux                  D  applied 1 plugins for [com.example.conflux]:
+2025-12-01 23:45:05.539 19917-19917 libMEOW                 com.example.conflux                  D    plugin 1: [libMEOW_gift.so]: 0xb400007bbe809820
+2025-12-01 23:45:05.539 19917-19917 libMEOW                 com.example.conflux                  D  rebuild call chain: 0xb400007abe8fa100
+2025-12-01 23:45:05.540 19917-19917 InputTransport          com.example.conflux                  D  Create ARC handle: 0xb400007ade84fcf0
+2025-12-01 23:45:05.540 19917-19917 InputEventReceiver      com.example.conflux                  D  Input log is disabled in InputEventReceiver.
+2025-12-01 23:45:05.540 19917-19917 InputTransport          com.example.conflux                  D  Input log is disabled in InputChannel.
+2025-12-01 23:45:05.596   978-1039  BufferQueueDebug        surfaceflinger                       E  [com.example.conflux/com.example.conflux.view.home.HomeActivity#160213](this:0xb4000079dc15c460,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'com.example.conflux/com.example.conflux.view.home.HomeActivity#160213'
+2025-12-01 23:45:05.607 19917-19917 BufferQueueConsumer     com.example.conflux                  D  [](id:4dcd00000000,api:0,p:-1,c:19917) connect: controlledByApp=false
+2025-12-01 23:45:05.611 19917-19917 config_debug            com.example.conflux                  I  updateDecorCaptionStatus: {1.0 510mcc10mnc [in_ID] ldltr sw360dp w360dp h724dp 480dpi nrml long widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 108 - 1080, 2280) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mMultiWindowMode=normal mMultiWindowId=0 mWindowResiable=6 mInLargeScreen=-1 mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mUiOptSpec=-1 mCurDisplayId=-1} s.1 fontWeightAdjustment=0} fromMultiWindow: true
+2025-12-01 23:45:05.612 19917-23817 libMEOW                 com.example.conflux                  D  meow new tls: 0xb400007abe8ba0c0
+2025-12-01 23:45:05.612 19917-23817 libMEOW                 com.example.conflux                  D  applied 1 plugins for [com.example.conflux]:
+2025-12-01 23:45:05.612 19917-23817 libMEOW                 com.example.conflux                  D    plugin 1: [libMEOW_gift.so]: 0xb400007bbe809820
+2025-12-01 23:45:05.612 19917-23817 libMEOW                 com.example.conflux                  D  rebuild call chain: 0xb400007abe82a030
+2025-12-01 23:45:05.627 19917-23817 OpenGLRenderer          com.example.conflux                  E  Unable to match the desired swap behavior.
+2025-12-01 23:45:05.654 19917-23817 MAGT_SYNC_FRAME         com.example.conflux                  D  MAGT Sync: MAGT is not supported. Disabling Sync.
+2025-12-01 23:45:05.733 19917-23817 BLASTBufferQueue        com.example.conflux                  D  [VRI[HomeActivity]#0](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=552743937487714(auto) mPendingTransactions.size=0 graphicBufferId=85542863634439 transform=0
+2025-12-01 23:45:05.735   978-1039  BufferQueueDebug        surfaceflinger                       E  [Surface(name=fa8b9a5 com.example.conflux/com.example.conflux.view.home.HomeActivity)/@0xfa63d59 - animation-leash of starting_reveal#160216](this:0xb4000079dc161f80,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'Surface(name=fa8b9a5 com.example.conflux/com.example.conflux.view.home.HomeActivity)/@0xfa63d59 - animation-leash of starting_reveal#160216'
+2025-12-01 23:45:05.774 19917-19917 ActivityThread          com.example.conflux                  D  mToDestroying.remove:ActivityRecord{8790ebd token=android.os.BinderProxy@f0ed9db {com.example.conflux/com.example.conflux.view.login.LoginActivity}}
+2025-12-01 23:45:05.989 19917-23799 example.conflux         com.example.conflux                  I  Compiler allocated 6153KB to compile void android.view.ViewRootImpl.performTraversals()
+2025-12-01 23:45:06.112   978-2730  BufferQueueDebug        surfaceflinger                       E  [Surface(name=5204b0a Splash Screen com.example.conflux)/@0xd0937be - animation-leash of window_animation#160218](this:0xb4000079dc10c8a0,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'Surface(name=5204b0a Splash Screen com.example.conflux)/@0xd0937be - animation-leash of window_animation#160218'
+2025-12-01 23:45:10.824 19917-23860 ProfileInstaller        com.example.conflux                  D  Installing profile for com.example.conflux
+2025-12-01 23:45:11.917 19917-19917 os.LiceInfo             com.example.conflux                  D  instance successfully. com.transsion.message.bank.v1.MessageBankLice@5f0212d from com.transsion.message.bank.IMessageBankLice
+2025-12-01 23:45:11.923 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.internal.policy.TranDecorViewImpl@fc8c3f3 from com.transsion.hubcore.internal.policy.ITranDecorView
+2025-12-01 23:45:12.029   978-1927  BufferQueueDebug        surfaceflinger                       E  [ActivityRecord{1ffab18 u0 com.example.conflux/.view.task.TaskActivity t2210}#160219](this:0xb4000079dc1cb550,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'ActivityRecord{1ffab18 u0 com.example.conflux/.view.task.TaskActivity t2210}#160219'
+2025-12-01 23:45:12.076 19917-23863 libMEOW                 com.example.conflux                  D  meow new tls: 0xb400007abe9aa1b0
+2025-12-01 23:45:12.077 19917-23863 libMEOW                 com.example.conflux                  D  applied 1 plugins for [com.example.conflux]:
+2025-12-01 23:45:12.077 19917-23863 libMEOW                 com.example.conflux                  D    plugin 1: [libMEOW_gift.so]: 0xb400007bbe809820
+2025-12-01 23:45:12.077 19917-23863 libMEOW                 com.example.conflux                  D  rebuild call chain: 0xb400007abe9ca1d0
+2025-12-01 23:45:12.077 19917-23863 libMEOW                 com.example.conflux                  D  meow delete tls: 0xb400007abe9aa1b0
+2025-12-01 23:45:12.079 19917-19917 ActivityThread          com.example.conflux                  D  ++ activityComponent:com.example.conflux/com.example.conflux.view.task.TaskActivity counts:1 ALEAK_CLEAR_SUPPORT:true
+2025-12-01 23:45:12.098 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.098 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.099 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.099 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.100 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.100 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.101 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.101 19917-19917 chaoyu                  com.example.conflux                  D  default scroll_friction: 0.015
+2025-12-01 23:45:12.129 19917-19917 TranActivi...pturboImpl com.example.conflux                  D  onResumeHork
+2025-12-01 23:45:12.132 19917-19917 VRI[TaskActivity]       com.example.conflux                  D  hardware acceleration = true, forceHwAccelerated = false
+2025-12-01 23:45:12.132 19917-19917 ViewRootImpl            com.example.conflux                  D  setView appearance:0 com.example.conflux/com.example.conflux.view.task.TaskActivity
+2025-12-01 23:45:12.134   978-1927  BufferQueueDebug        surfaceflinger                       E  [21fd72e com.example.conflux/com.example.conflux.view.task.TaskActivity#160220](this:0xb4000079dc150e20,id:-1,api:0,p:-1,c:-1) id info cannot be read from '21fd72e com.example.conflux/com.example.conflux.view.task.TaskActivity#160220'
+2025-12-01 23:45:12.138 19917-19917 InputTransport          com.example.conflux                  D  Create ARC handle: 0xb400007ade866070
+2025-12-01 23:45:12.138 19917-19917 InputEventReceiver      com.example.conflux                  D  Input log is disabled in InputEventReceiver.
+2025-12-01 23:45:12.138 19917-19917 InputTransport          com.example.conflux                  D  Input log is disabled in InputChannel.
+2025-12-01 23:45:12.147   978-1039  BufferQueueDebug        surfaceflinger                       E  [com.example.conflux/com.example.conflux.view.task.TaskActivity#160221](this:0xb4000079dc10c8a0,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'com.example.conflux/com.example.conflux.view.task.TaskActivity#160221'
+2025-12-01 23:45:12.160 19917-19917 BufferQueueConsumer     com.example.conflux                  D  [](id:4dcd00000001,api:0,p:-1,c:19917) connect: controlledByApp=false
+2025-12-01 23:45:12.161 19917-19917 config_debug            com.example.conflux                  I  updateDecorCaptionStatus: {1.0 510mcc10mnc [in_ID] ldltr sw360dp w360dp h724dp 480dpi nrml long widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 108 - 1080, 2280) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mMultiWindowMode=normal mMultiWindowId=0 mWindowResiable=6 mInLargeScreen=-1 mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mUiOptSpec=-1 mCurDisplayId=-1} s.1 fontWeightAdjustment=0} fromMultiWindow: true
+2025-12-01 23:45:12.161 19917-23817 OpenGLRenderer          com.example.conflux                  E  Unable to match the desired swap behavior.
+2025-12-01 23:45:12.176 19917-23817 BLASTBufferQueue        com.example.conflux                  D  [VRI[TaskActivity]#1](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=552750381497792(auto) mPendingTransactions.size=0 graphicBufferId=85542863634446 transform=0
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D  Other Tasks (Akademik): 2
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D    - Planning studi mandiri | Biasa | 2025-12-08
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D    - Planning studi mandiri | Biasa | 2025-12-08
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D  Deadline Tasks (Akademik): 1
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D    - Video PSS | Deadline | 2025-12-02
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D  Priority Tasks (Akademik): 2
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D    - Entry jurnal harian | 2025-12-01
+2025-12-01 23:45:12.179 19917-19917 TaskActivity            com.example.conflux                  D    - Entry jurnal harian | 2025-12-01
+2025-12-01 23:45:12.180   978-2730  BufferQueueDebug        surfaceflinger                       E  [Transition Root: ActivityRecord{1ffab18 u0 com.example.conflux/.view.task.TaskActivity t2210}#160224](this:0xb4000079dc192610,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'Transition Root: ActivityRecord{1ffab18 u0 com.example.conflux/.view.task.TaskActivity t2210}#160224'
+2025-12-01 23:45:12.183   978-2730  BufferQueueDebug        surfaceflinger                       E  [cbd2efb ActivityRecordInputSink com.example.conflux/.view.task.TaskActivity#160225](this:0xb4000079dc13fcc0,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'cbd2efb ActivityRecordInputSink com.example.conflux/.view.task.TaskActivity#160225'
+2025-12-01 23:45:12.512 19917-23817 OpenGLRenderer          com.example.conflux                  D  endAllActiveAnimators on 0xb400007c1e85e0f0 (FrameLayout) with handle 0xb400007ade8608e0
+2025-12-01 23:45:12.521 19917-23807 BLASTBufferQueue        com.example.conflux                  D  [VRI[HomeActivity]#0](f:0,a:2) destructor()
+2025-12-01 23:45:12.521 19917-23807 BufferQueueConsumer     com.example.conflux                  D  [VRI[HomeActivity]#0(BLAST Consumer)0](id:4dcd00000000,api:0,p:-1,c:19917) disconnect
+2025-12-01 23:45:12.523 19917-19917 ActivityThread          com.example.conflux                  D  mToDestroying.remove:ActivityRecord{ff8e109 token=android.os.BinderProxy@33f866e {com.example.conflux/com.example.conflux.view.home.HomeActivity}}
+2025-12-01 23:45:12.524 19917-19917 WindowOnBackDispatcher  com.example.conflux                  W  sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda20@519dbee
+2025-12-01 23:45:12.528 19917-19917 View                    com.example.conflux                  D  [Warning] assignParent to null: this = DecorView@8a2df3c[HomeActivity]
+2025-12-01 23:45:12.532 19917-19917 InputTransport          com.example.conflux                  D  Destroy ARC handle: 0xb400007ade84fcf0
+2025-12-01 23:45:13.381 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.appturbo.implement.TranAppturboComponentImpl@4ebbe1a from com.transsion.hubcore.appturbo.ITranAppturboComponent
+2025-12-01 23:45:13.381 19917-19917 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.magellan.implement.TranMagellanComponentImpl@e680d4b from com.transsion.hubcore.magellan.ITranMagellanComponent
+2025-12-01 23:45:13.383 19917-19917 OverScroller            com.example.conflux                  D  overscroller os_friction: 0.82
+2025-12-01 23:45:13.387 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling startFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:13.390 19917-19917 ScrollIdentify          com.example.conflux                  I  on fling
+2025-12-01 23:45:13.400 19917-23846 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.widget.TranScrollPolicyImpl@3fea841 from com.transsion.hubcore.widget.ITranScrollPolicy
+2025-12-01 23:45:13.402 19917-23846 TranClassInfo           com.example.conflux                  D  instance successfully. com.transsion.hubcore.spdopts.magellan.implement.TranScrollPolicyMagellanImpl@df7a1e6 from com.transsion.hubcore.magellan.ITranMagellanScrollPolicyComponent
+2025-12-01 23:45:13.406 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling releaseFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:13.406 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling releaseFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:13.421 19917-23846 SBE                     com.example.conflux                  E  this page is abnormal implementation
+2025-12-01 23:45:14.691 19917-19917 OverScroller            com.example.conflux                  D  overscroller os_friction: 0.82
+2025-12-01 23:45:14.692 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling startFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:14.694 19917-19917 ScrollIdentify          com.example.conflux                  I  on fling
+2025-12-01 23:45:14.719 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling releaseFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:14.719 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling releaseFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:14.723 19917-23846 SBE                     com.example.conflux                  E  this page is abnormal implementation
+2025-12-01 23:45:14.978 19917-23800 example.conflux         com.example.conflux                  W  Cleared Reference was only reachable from finalizer (only reported once)
+2025-12-01 23:45:14.992 19917-19917 FinalizerDaemon         com.example.conflux                  W  type=1400 audit(0.0:555206): avc:  denied  { getopt } for  path="/dev/socket/usap_pool_primary" scontext=u:r:untrusted_app:s0:c237,c257,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=com.shopee.id
+2025-12-01 23:45:15.010 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling releaseFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:15.085 19917-19917 OverScroller            com.example.conflux                  D  overscroller os_friction: 0.82
+2025-12-01 23:45:15.085 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling startFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:15.086 19917-19917 ScrollIdentify          com.example.conflux                  I  on fling
+2025-12-01 23:45:15.110 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling releaseFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:15.110 19917-19917 OverScroller            com.example.conflux                  D  SplineOverScroller fling releaseFlingBoost mPowerHandle = [0]
+2025-12-01 23:45:15.119 19917-23846 SBE                     com.example.conflux                  E  this page is abnormal implementation
+2025-12-01 23:45:15.615 19917-19917 ScrollIdentify          com.example.conflux                  I  on fling
